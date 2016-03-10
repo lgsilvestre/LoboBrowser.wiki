@@ -6,4 +6,10 @@ Lobo is an extensible all-Java web browser and RIA platform. It supports HTML 4,
 
 1. **[Descripción del proyecto](https://github.com/lsilvestre/LoboBrowser/wiki/Descripción-proyectos)**
 
-2. [Otros Links](https://github.com/lsilvestre/LoboBrowser/issues/6)
+2. **[Compilar el proyecto](https://github.com/lsilvestre/LoboBrowser/wiki/Como-compilar)**
+
+3. **[Desarrollo del proyecto](https://github.com/lsilvestre/LoboBrowser/wiki/Desarrollo-del-proyecto)**
+
+4. **[Integrantes](https://github.com/lsilvestre/LoboBrowser/wiki/Como-compilar)**
+
+4. **[Otros Links](https://github.com/lsilvestre/LoboBrowser/wiki/Integrantes)**
