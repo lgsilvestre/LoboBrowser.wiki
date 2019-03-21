@@ -1,1 +1,5 @@
-Instrucciones para compilar Lobo Browser
+Integrantes:::
+
+Hugo
+Paco 
+Luis
